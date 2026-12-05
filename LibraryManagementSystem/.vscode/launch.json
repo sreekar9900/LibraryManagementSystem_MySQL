@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Library GUI (window)",
+            "request": "launch",
+            "mainClass": "LibraryGUI",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Run Library Management System",
+            "request": "launch",
+            "mainClass": "LibraryManagementSystem",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}

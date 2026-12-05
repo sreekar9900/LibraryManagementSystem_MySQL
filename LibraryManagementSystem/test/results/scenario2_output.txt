@@ -1,0 +1,320 @@
+
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+---- All Books ----
+ID       Title                        Author               Category       Total Avail Issued
+--------------------------------------------------------------------------------------------
+B001     Clean Code                   Robert Martin        Programming        1     1      0
+B002     Algorithms                   CLRS                 General            3     2      1
+--------------------------------------------------------------------------------------------
+  2 title(s) listed.
+
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Registered Students ----
+ID       Name                     Reg. No.         Contact                     Books
+------------------------------------------------------------------------------------
+S001     Asha Rao                 AP23110010001    9876543210                      1
+------------------------------------------------------------------------------------
+  1 student(s) listed. ('Books' = books currently issued.)
+
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Active Transactions ----
+Txn     Student  Name             Book     Title                  Issued     Due        Status
+----------------------------------------------------------------------------------------------------------------------
+T0002   S001     Asha Rao         B002     Algorithms             2026-11-12 2026-11-26 Active
+----------------------------------------------------------------------------------------------------------------------
+  1 transaction(s) listed.
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+---- Library Summary ----
+  Book titles            : 2
+  Total book copies      : 4
+  Available copies       : 3
+  Issued copies          : 1
+  Registered students    : 1
+  Active transactions    : 1
+  Overdue books          : 0
+  Loan period            : 14 days
+  Fine per overdue day   : Rs. 2.00
+  Today's date           : 2026-11-12
+
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Return Book ----
+Enter Transaction ID (for example T0001):   [SUCCESS] Book returned successfully.
+  Transaction ID : T0002
+  Student        : Asha Rao
+  Book           : 'Algorithms'
+  Issue date     : 2026-11-12
+  Due date       : 2026-11-26
+  Return date    : 2026-11-12
+  Returned on time. No fine.
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+---- Library Summary ----
+  Book titles            : 2
+  Total book copies      : 4
+  Available copies       : 4
+  Issued copies          : 0
+  Registered students    : 1
+  Active transactions    : 0
+  Overdue books          : 0
+  Loan period            : 14 days
+  Fine per overdue day   : Rs. 2.00
+  Today's date           : 2026-11-12
+
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+All data has been saved. Thank you for using the Library Management System. Goodbye!

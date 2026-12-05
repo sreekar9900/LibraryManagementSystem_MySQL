@@ -1,0 +1,63 @@
+PASS  Add book stores all fields
+PASS  Duplicate book ID rejected
+PASS  Auto-generated book ID is next free number
+PASS  Negative quantity rejected
+PASS  Zero quantity rejected
+PASS  Empty title rejected
+PASS  Invalid ID characters rejected
+PASS  Failed adds did not change the book count
+PASS  Student registered
+PASS  Duplicate student ID rejected
+PASS  Duplicate registration number rejected
+PASS  Auto-generated student ID
+PASS  Search by title finds book
+PASS  Search by author finds book
+PASS  Search by ID finds book
+PASS  Search with no match returns empty list
+PASS  Empty search text rejected
+PASS  Issue creates transaction T0001
+PASS  Issue date and due date (14 days) recorded
+PASS  Available quantity reduced after issue
+PASS  Duplicate issue (same student, same book) rejected
+PASS  Nonexistent student rejected
+PASS  Nonexistent book rejected
+PASS  Issuing unavailable book rejected
+PASS  Quantities unchanged by rejected issues
+PASS  Cannot delete student with issued books
+PASS  Cannot delete book with issued copies
+PASS  Cannot reduce quantity below issued copies
+PASS  Update keeps blank fields and adjusts available count
+PASS  Books survive restart
+PASS  Students survive restart
+PASS  Active transactions survive restart
+PASS  Quantities survive restart
+PASS  On-time return has zero overdue days and zero fine
+PASS  Quantity restored after return
+PASS  Returning the same transaction twice rejected
+PASS  Returning a never-issued transaction rejected
+PASS  Empty transaction ID rejected
+PASS  Quantity unchanged by rejected returns
+PASS  Overdue list contains late transaction
+PASS  Overdue days for active record = 6
+PASS  Late return: 6 days overdue
+PASS  Late return: default fine 6 x Rs.2.00 = 12.00
+PASS  Late return restored quantity
+PASS  Invalid fine rejected
+PASS  Invalid loan period rejected
+PASS  New loan period (7 days) used for due date
+PASS  Settings survive restart
+PASS  Configured fine: 13 days x Rs.5.50 = 71.50
+PASS  Student with no outstanding books can be removed
+PASS  Book with no issued copies can be deleted
+PASS  History is kept after removal
+PASS  Fourth book rejected (maximum 3 per student)
+PASS  Corrupted lines skipped, valid lines kept
+PASS  Warnings reported for corrupted lines
+PASS  Quoted comma in title is read correctly
+PASS  Empty students file handled
+PASS  Missing issue file created automatically
+PASS  Backup kept for damaged file
+PASS  Missing data folder is created automatically
+PASS  Wrong available quantity in file is corrected from records
+
+Result: 61 passed, 0 failed.

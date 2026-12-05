@@ -1,0 +1,68 @@
+[WARNING] books.csv line 7 skipped: unterminated quote
+[WARNING] books.csv line 3 skipped: expected 6 fields but found 1
+[WARNING] books.csv line 4 skipped: a quantity is not a valid number
+[WARNING] books.csv line 5 skipped: duplicate book ID B001
+
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+---- All Books ----
+ID       Title                        Author               Category       Total Avail Issued
+--------------------------------------------------------------------------------------------
+B001     Good Book                    Some Author          Cat                3     3      0
+B003     Quoted, Title                Auth                 Cat                2     2      0
+--------------------------------------------------------------------------------------------
+  2 title(s) listed.
+
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+All data has been saved. Thank you for using the Library Management System. Goodbye!

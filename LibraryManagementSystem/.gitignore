@@ -1,0 +1,11 @@
+# Compiled output
+bin/
+*.class
+
+# Temporary and backup files created by the program
+*.tmp
+*.bak-*
+
+# Editor / OS files
+.DS_Store
+Thumbs.db

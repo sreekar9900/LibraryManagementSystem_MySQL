@@ -1,0 +1,261 @@
+
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+---- Overdue Books (as of 2026-11-12) ----
+Txn     Student  Name             Book     Title                  Issued     Due        Status
+----------------------------------------------------------------------------------------------------------------------
+T0001   S001     Asha Rao         B001     Clean Code             2026-10-13 2026-10-27 OVERDUE 16 day(s), fine so far Rs. 32.00
+----------------------------------------------------------------------------------------------------------------------
+  1 transaction(s) listed.
+
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+---- Active Transactions ----
+Txn     Student  Name             Book     Title                  Issued     Due        Status
+----------------------------------------------------------------------------------------------------------------------
+T0001   S001     Asha Rao         B001     Clean Code             2026-10-13 2026-10-27 OVERDUE 16 day(s), fine so far Rs. 32.00
+----------------------------------------------------------------------------------------------------------------------
+  1 transaction(s) listed.
+
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Return Book ----
+Enter Transaction ID (for example T0001):   [SUCCESS] Book returned successfully.
+  Transaction ID : T0001
+  Student        : Asha Rao
+  Book           : 'Clean Code'
+  Issue date     : 2026-10-13
+  Due date       : 2026-10-27
+  Return date    : 2026-11-12
+  *** LATE RETURN: 16 day(s) overdue ***
+  Fine to collect: Rs. 32.00 (16 day(s) x Rs. 2.00 per day)
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Fine and Loan Settings ----
+  Current loan period : 14 days
+  Current fine per day: Rs. 2.00
+  (Press Enter to keep a value. New values apply to future issues and returns.)
+New fine per day (0 - 10000):   [ERROR] 'abc' is not a valid number.
+New fine per day (0 - 10000):   [ERROR] Value must be between 0 and 10000.
+New fine per day (0 - 10000): New loan period in days (1 - 365):   [ERROR] Value must be at least 1.
+New loan period in days (1 - 365):   [ERROR] Value must be at most 365.
+New loan period in days (1 - 365):   [SUCCESS] Settings saved. Loan period: 7 days, fine per day: Rs. 5.00.
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Issue Book ----
+Enter Student ID:   Student : Ravi Kumar (AP23110010002)
+Enter Book ID:   Book    : 'Clean Code' by Robert Martin (available copies: 2)
+  [SUCCESS] Book issued successfully.
+  Transaction ID : T0002
+  Issue date     : 2026-11-12
+  Due date       : 2026-11-19 (7 days)
+
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+---- Complete Transaction History ----
+Txn     Student  Name             Book     Title                  Issued     Due        Status
+----------------------------------------------------------------------------------------------------------------------
+T0001   S001     Asha Rao         B001     Clean Code             2026-10-13 2026-10-27 Returned 2026-11-12 (fine Rs. 32.00)
+T0002   S002     Ravi Kumar       B001     Clean Code             2026-11-12 2026-11-19 Active
+----------------------------------------------------------------------------------------------------------------------
+  2 transaction(s) listed.
+
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+All data has been saved. Thank you for using the Library Management System. Goodbye!

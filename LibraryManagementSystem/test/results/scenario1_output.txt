@@ -1,0 +1,934 @@
+
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice:   [ERROR] Invalid choice '9'. Please enter a number from 1 to 7.
+Enter your choice:   [ERROR] Input cannot be empty. Please enter a number from 1 to 7.
+Enter your choice:   [ERROR] Invalid choice 'abc'. Please enter a number from 1 to 7.
+Enter your choice: 
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+---- Add New Book ----
+Enter Book ID (press Enter to auto-generate, or type CANCEL): Enter title: Enter author: Enter category (press Enter for 'General'): Enter quantity (number of copies):   [ERROR] 'abc' is not a valid whole number.
+Enter quantity (number of copies):   [ERROR] Value must be at least 1.
+Enter quantity (number of copies):   [ERROR] Input cannot be empty. Please enter a whole number.
+Enter quantity (number of copies):   [SUCCESS] Book added: B001 - 'Clean Code' (1 copy).
+
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+---- Add New Book ----
+Enter Book ID (press Enter to auto-generate, or type CANCEL):   [ERROR] A book with ID 'B001' already exists. Book IDs must be unique.
+Enter Book ID (press Enter to auto-generate, or type CANCEL):   [INFO] Add book cancelled.
+
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+---- Add New Book ----
+Enter Book ID (press Enter to auto-generate, or type CANCEL):   [INFO] Generated ID: B002
+Enter title: Enter author: Enter category (press Enter for 'General'): Enter quantity (number of copies):   [SUCCESS] Book added: B002 - 'Algorithms' (3 copies).
+
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+---- Add New Book ----
+Enter Book ID (press Enter to auto-generate, or type CANCEL):   [INFO] Generated ID: B003
+Enter title: Enter author: Enter category (press Enter for 'General'): Enter quantity (number of copies):   [ERROR] Title cannot be empty.
+
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+  SEARCH BOOKS
+========================================
+
+1. Search by Book ID
+2. Search by Title
+3. Search by Author
+4. Search by Any Keyword
+0. Back
+
+========================================
+Enter your choice: Enter title to search: 
+---- Search Results (1 found) ----
+ID       Title                        Author               Category       Total Avail Issued
+--------------------------------------------------------------------------------------------
+B001     Clean Code                   Robert Martin        Programming        1     1      0
+--------------------------------------------------------------------------------------------
+  1 title(s) listed.
+
+========================================
+  SEARCH BOOKS
+========================================
+
+1. Search by Book ID
+2. Search by Title
+3. Search by Author
+4. Search by Any Keyword
+0. Back
+
+========================================
+Enter your choice: Enter Book ID to search: 
+---- Search Results (1 found) ----
+ID       Title                        Author               Category       Total Avail Issued
+--------------------------------------------------------------------------------------------
+B002     Algorithms                   CLRS                 General            3     3      0
+--------------------------------------------------------------------------------------------
+  1 title(s) listed.
+
+========================================
+  SEARCH BOOKS
+========================================
+
+1. Search by Book ID
+2. Search by Title
+3. Search by Author
+4. Search by Any Keyword
+0. Back
+
+========================================
+Enter your choice: Enter author to search: 
+---- Search Results (0 found) ----
+  No books matched 'nobody'.
+
+========================================
+  SEARCH BOOKS
+========================================
+
+1. Search by Book ID
+2. Search by Title
+3. Search by Author
+4. Search by Any Keyword
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+---- All Books ----
+ID       Title                        Author               Category       Total Avail Issued
+--------------------------------------------------------------------------------------------
+B001     Clean Code                   Robert Martin        Programming        1     1      0
+B002     Algorithms                   CLRS                 General            3     3      0
+--------------------------------------------------------------------------------------------
+  2 title(s) listed.
+
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Register New Student ----
+Enter Student ID (press Enter to auto-generate, or type CANCEL): Enter student name: Enter registration number: Enter contact details (phone or email):   [SUCCESS] Student registered: S001 - Asha Rao (AP23110010001).
+
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Register New Student ----
+Enter Student ID (press Enter to auto-generate, or type CANCEL): Enter student name: Enter registration number: Enter contact details (phone or email):   [SUCCESS] Student registered: S002 - Ravi Kumar (AP23110010002).
+
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Register New Student ----
+Enter Student ID (press Enter to auto-generate, or type CANCEL): Enter student name: Enter registration number: Enter contact details (phone or email):   [ERROR] Registration number 'AP23110010001' is already registered to student S001 (Asha Rao).
+
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Register New Student ----
+Enter Student ID (press Enter to auto-generate, or type CANCEL):   [ERROR] A student with ID 'S001' already exists. Student IDs must be unique.
+Enter Student ID (press Enter to auto-generate, or type CANCEL):   [INFO] Registration cancelled.
+
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Registered Students ----
+ID       Name                     Reg. No.         Contact                     Books
+------------------------------------------------------------------------------------
+S001     Asha Rao                 AP23110010001    9876543210                      0
+S002     Ravi Kumar               AP23110010002    ravi@example.com                0
+------------------------------------------------------------------------------------
+  2 student(s) listed. ('Books' = books currently issued.)
+
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Issue Book ----
+Enter Student ID:   Student : Asha Rao (AP23110010001)
+Enter Book ID:   Book    : 'Clean Code' by Robert Martin (available copies: 1)
+  [SUCCESS] Book issued successfully.
+  Transaction ID : T0001
+  Issue date     : 2026-11-12
+  Due date       : 2026-11-26 (14 days)
+
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Issue Book ----
+Enter Student ID:   Student : Ravi Kumar (AP23110010002)
+Enter Book ID:   Book    : 'Clean Code' by Robert Martin (available copies: 0)
+  [ERROR] 'Clean Code' is not available: all 1 copy is currently issued.
+
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Issue Book ----
+Enter Student ID:   [ERROR] No student found with ID 'S999'.
+
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Issue Book ----
+Enter Student ID:   Student : Asha Rao (AP23110010001)
+Enter Book ID:   [ERROR] No book found with ID 'B999'.
+
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Issue Book ----
+Enter Student ID:   [ERROR] Student ID cannot be empty.
+
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Books Issued to a Student ----
+Enter Student ID:   Student: Asha Rao (AP23110010001)
+Txn     Student  Name             Book     Title                  Issued     Due        Status
+----------------------------------------------------------------------------------------------------------------------
+T0001   S001     Asha Rao         B001     Clean Code             2026-11-12 2026-11-26 Active
+----------------------------------------------------------------------------------------------------------------------
+  1 transaction(s) listed.
+
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Available Books ----
+ID       Title                        Author               Category       Total Avail Issued
+--------------------------------------------------------------------------------------------
+B002     Algorithms                   CLRS                 General            3     3      0
+--------------------------------------------------------------------------------------------
+  1 title(s) listed.
+
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Remove Student ----
+Enter Student ID to remove:   Student: S001 | Asha Rao | AP23110010001 | 9876543210
+  [ERROR] Cannot remove Asha Rao: 1 book is still issued. Return them first.
+
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+---- Delete Book ----
+Enter Book ID to delete:   Book: B001 | Clean Code | Robert Martin | Programming | total=1 | available=0
+  [ERROR] Cannot delete 'Clean Code': 1 copy is currently issued to students.
+
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Return Book ----
+Enter Transaction ID (for example T0001):   [SUCCESS] Book returned successfully.
+  Transaction ID : T0001
+  Student        : Asha Rao
+  Book           : 'Clean Code'
+  Issue date     : 2026-11-12
+  Due date       : 2026-11-26
+  Return date    : 2026-11-12
+  Returned on time. No fine.
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Return Book ----
+Enter Transaction ID (for example T0001):   [ERROR] Transaction T0001 was already returned on 2026-11-12. A transaction cannot be returned twice.
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Return Book ----
+Enter Transaction ID (for example T0001):   [ERROR] No transaction found with ID 'T9999'. This book was never issued under that ID.
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Return Book ----
+Enter Transaction ID (for example T0001):   [ERROR] Transaction ID cannot be empty.
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Return Book ----
+Enter Student ID: Enter Book ID:   [ERROR] Asha Rao does not currently have 'Clean Code' issued. Nothing to return.
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+---- Active Transactions ----
+  (no transactions to display)
+
+========================================
+  RETURN BOOK
+========================================
+
+1. Return by Transaction ID
+2. Return by Student ID and Book ID
+3. View Active Transactions
+4. View / Change Fine and Loan Settings
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Issue Book ----
+Enter Student ID:   Student : Asha Rao (AP23110010001)
+Enter Book ID:   Book    : 'Algorithms' by CLRS (available copies: 3)
+  [SUCCESS] Book issued successfully.
+  Transaction ID : T0002
+  Issue date     : 2026-11-12
+  Due date       : 2026-11-26 (14 days)
+
+========================================
+  ISSUE BOOK
+========================================
+
+1. Issue a Book to a Student
+2. View Available Books
+3. View Books Issued to a Student
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Remove Student ----
+Enter Student ID to remove:   Student: S002 | Ravi Kumar | AP23110010002 | ravi@example.com
+Remove student 'Ravi Kumar' permanently? (y/n):   [ERROR] Please type 'y' for yes or 'n' for no.
+Remove student 'Ravi Kumar' permanently? (y/n):   [INFO] Removal cancelled. Nothing was changed.
+
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+---- Remove Student ----
+Enter Student ID to remove:   Student: S002 | Ravi Kumar | AP23110010002 | ravi@example.com
+Remove student 'Ravi Kumar' permanently? (y/n):   [SUCCESS] Student removed: S002 - Ravi Kumar.
+
+========================================
+  STUDENT MANAGEMENT
+========================================
+
+1. Register New Student
+2. Display Registered Students
+3. Search Students
+4. Update Student Details
+5. Remove Student
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+---- Delete Book ----
+Enter Book ID to delete:   Book: B002 | Algorithms | CLRS | General | total=3 | available=2
+  [ERROR] Cannot delete 'Algorithms': 1 copy is currently issued to students.
+
+========================================
+  BOOK MANAGEMENT
+========================================
+
+1. Add New Book
+2. Display All Books
+3. Search Books
+4. Update Book Details
+5. Delete Book
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+---- Library Summary ----
+  Book titles            : 2
+  Total book copies      : 4
+  Available copies       : 3
+  Issued copies          : 1
+  Registered students    : 1
+  Active transactions    : 1
+  Overdue books          : 0
+  Loan period            : 14 days
+  Fine per overdue day   : Rs. 2.00
+  Today's date           : 2026-11-12
+
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+---- Issued Books (books with copies currently out) ----
+ID       Title                        Author               Category       Total Avail Issued
+--------------------------------------------------------------------------------------------
+B002     Algorithms                   CLRS                 General            3     2      1
+--------------------------------------------------------------------------------------------
+  1 title(s) listed.
+
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+---- Complete Transaction History ----
+Txn     Student  Name             Book     Title                  Issued     Due        Status
+----------------------------------------------------------------------------------------------------------------------
+T0001   S001     Asha Rao         B001     Clean Code             2026-11-12 2026-11-26 Returned 2026-11-12
+T0002   S001     Asha Rao         B002     Algorithms             2026-11-12 2026-11-26 Active
+----------------------------------------------------------------------------------------------------------------------
+  2 transaction(s) listed.
+
+========================================
+  LIBRARY REPORTS
+========================================
+
+1. All Books
+2. Available Books
+3. Issued Books
+4. Registered Students
+5. Active Transactions
+6. Overdue Books
+7. Library Summary (totals)
+8. Complete Transaction History
+0. Back
+
+========================================
+Enter your choice: 
+========================================
+       LIBRARY MANAGEMENT SYSTEM
+========================================
+
+1. Book Management
+2. Student Management
+3. Issue Book
+4. Return Book
+5. Search Books
+6. Library Reports
+7. Exit
+
+========================================
+Enter your choice: 
+All data has been saved. Thank you for using the Library Management System. Goodbye!
